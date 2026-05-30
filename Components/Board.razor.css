@@ -1,0 +1,23 @@
+.board {
+    margin-top: 1em;
+    width: 30em;
+    height: 24em;
+    display: inline-flex;
+    flex-wrap: wrap;
+    border-left: 10px solid var(--board-bg);
+}
+
+.container {
+    width: 4em;
+    height: 4em;
+    padding: 4px;
+    position: relative;
+}
+
+.container span {
+    width: 3.5em;
+    height: 3.5em;
+    border-radius: 50%;
+    box-shadow: 0 0 0 3em var(--board-bg);
+    position: absolute;
+}

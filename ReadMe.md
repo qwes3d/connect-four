@@ -1,0 +1,1 @@
+This project is a Connect Four game built using Blazor and .NET 8. The purpose of the project is to learn component-based web development using Razor components, CSS isolation, event handling, and C# programming within a Blazor application. The application displays a Connect Four board and will be expanded with game logic, player turns, and win detection.
