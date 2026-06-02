@@ -19,6 +19,7 @@ C:\Users\User\Desktop\2026\ConnectFour\obj\Debug\net10.0\ConnectFour.sourcelink.
 C:\Users\User\Desktop\2026\ConnectFour\obj\Debug\net10.0\rjimswa.dswa.cache.json
 C:\Users\User\Desktop\2026\ConnectFour\obj\Debug\net10.0\rjsmrazor.dswa.cache.json
 C:\Users\User\Desktop\2026\ConnectFour\obj\Debug\net10.0\rjsmcshtml.dswa.cache.json
+C:\Users\User\Desktop\2026\ConnectFour\obj\Debug\net10.0\scopedcss\Components\Board.razor.rz.scp.css
 C:\Users\User\Desktop\2026\ConnectFour\obj\Debug\net10.0\scopedcss\Components\Layout\MainLayout.razor.rz.scp.css
 C:\Users\User\Desktop\2026\ConnectFour\obj\Debug\net10.0\scopedcss\Components\Layout\NavMenu.razor.rz.scp.css
 C:\Users\User\Desktop\2026\ConnectFour\obj\Debug\net10.0\scopedcss\Components\Layout\ReconnectModal.razor.rz.scp.css
@@ -72,8 +73,6 @@ C:\Users\User\Desktop\2026\ConnectFour\obj\Debug\net10.0\compressed\127ln78bqb-{
 C:\Users\User\Desktop\2026\ConnectFour\obj\Debug\net10.0\compressed\6c2w37mbjq-{0}-13ja33weya-13ja33weya.gz
 C:\Users\User\Desktop\2026\ConnectFour\obj\Debug\net10.0\compressed\38grwflvg6-{0}-wmp8iwak4q-wmp8iwak4q.gz
 C:\Users\User\Desktop\2026\ConnectFour\obj\Debug\net10.0\compressed\fecu9w6d36-{0}-2lgipwaf5j-2lgipwaf5j.gz
-C:\Users\User\Desktop\2026\ConnectFour\obj\Debug\net10.0\compressed\8t7ubqbmk6-{0}-0kri1a7udx-0kri1a7udx.gz
-C:\Users\User\Desktop\2026\ConnectFour\obj\Debug\net10.0\compressed\qps0edvuu1-{0}-0kri1a7udx-0kri1a7udx.gz
 C:\Users\User\Desktop\2026\ConnectFour\obj\Debug\net10.0\staticwebassets.build.json
 C:\Users\User\Desktop\2026\ConnectFour\obj\Debug\net10.0\staticwebassets.build.json.cache
 C:\Users\User\Desktop\2026\ConnectFour\obj\Debug\net10.0\staticwebassets.development.json
@@ -84,3 +83,5 @@ C:\Users\User\Desktop\2026\ConnectFour\obj\Debug\net10.0\refint\ConnectFour.dll
 C:\Users\User\Desktop\2026\ConnectFour\obj\Debug\net10.0\ConnectFour.pdb
 C:\Users\User\Desktop\2026\ConnectFour\obj\Debug\net10.0\ConnectFour.genruntimeconfig.cache
 C:\Users\User\Desktop\2026\ConnectFour\obj\Debug\net10.0\ref\ConnectFour.dll
+C:\Users\User\Desktop\2026\ConnectFour\obj\Debug\net10.0\compressed\8t7ubqbmk6-{0}-qtwq6pwwhh-qtwq6pwwhh.gz
+C:\Users\User\Desktop\2026\ConnectFour\obj\Debug\net10.0\compressed\qps0edvuu1-{0}-qtwq6pwwhh-qtwq6pwwhh.gz

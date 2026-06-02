@@ -34,7 +34,7 @@ public class GameState
 
                 PlayerTurn = (byte)(PlayerTurn == 1 ? 2 : 1);
 
-                return row;
+                return (byte)(row - 1);
             }
         }
 
